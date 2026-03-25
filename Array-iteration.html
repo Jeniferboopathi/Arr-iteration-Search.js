@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Iteration Methods</title>
+</head>
+<body>
+<h2>Iteration Methods</h2>
+<button onclick="runIteration()">Run Iteration</button>
+<p id="output"></p>
+<script>
+function runIteration(){
+
+  let numbers = [1, 2, 3, 4, 5];
+
+  // map → double values
+  let doubled = numbers.map(num => num * 2);
+
+  // filter → even numbers
+  let evens = numbers.filter(num => num % 2 === 0);
+
+  // reduce → sum
+  let sum = numbers.reduce((acc, curr) => acc + curr, 0);
+
+  let result = `
+  Original: ${numbers} <br><br>
+  map(): ${doubled} <br>
+  filter(): ${evens} <br>
+  reduce(): ${sum}
+  `;
+  document.getElementById("output").innerHTML = result;
+}
+</script>
+</body>
+</html>

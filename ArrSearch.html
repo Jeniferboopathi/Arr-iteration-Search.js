@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Methods</title>
+</head>
+<body>
+<h2>Search Methods</h2>
+<button onclick="runSearch()">Run Search</button>
+<p id="output"></p>
+<script>
+function runSearch(){
+  let numbers = [2, 5, 8, 12, 15];
+
+  // find → first number > 10
+  let firstGreater = numbers.find(num => num > 10);
+
+  // includes → check value
+  let check = numbers.includes(5);
+
+  let result = `
+  Array: ${numbers} <br><br>
+  find(): First > 10 → ${firstGreater} <br>
+  includes(): Contains 5 → ${check}
+  `;
+  document.getElementById("output").innerHTML = result;
+}
+</script>
+</body>
+</html>
